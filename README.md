@@ -1,4 +1,4 @@
-# Reposit-rio_Aula_PCD
+# Repositório_Aula_PCD
 Aluno: Gabriel de Oliveira Paiva
 
 Ilum Escola de Ciência, CNPEM
